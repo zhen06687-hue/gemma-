@@ -1,0 +1,31 @@
+{
+  "competition": "gemma-4-developer-agent",
+  "account": "zgs6666",
+  "generated_at": "2026-12-06",
+  "note": "日期为按页面相对时间换算，可能有一日误差；空分数表示 Timeout 或未显示。",
+  "submissions": [
+    {"change": "父包 B ref 58826150；原 B rank-16 main_lora 不变，仅 thinking 4096→1024、calls 28→36", "public": "0.18", "private": "0.17", "sha": "c2af7a6b", "status": "完成", "date": "2026-12-04", "name": "B_tb1024_c36"},
+    {"change": "12K 编辑 LoRA + 1024/36；把 B_lora12k 从 0.15 拉回 0.17", "public": "0.17", "private": "0.15", "sha": "", "status": "完成", "date": "2026-12-02", "name": "lora12k 36 1024"},
+    {"change": "单步编辑 LoRA 重训到 12K steps + 早停；9 tools / 28 calls / 8 min / 80 turns / 240s / thinking 4096", "public": "0.15", "private": "0.13", "sha": "8a2b0352", "status": "完成", "date": "2026-12-01", "name": "B_lora12k"},
+    {"change": "调用 28→40；同 rank-16 main_lora；加调用没有加分", "public": "0.15", "private": "0.15", "sha": "02cdf120", "status": "完成", "date": "2026-11-30", "name": "B40"},
+    {"change": "20 例 × 5 步续训；本地 3/8→4/8、换题 5/8→6/8，但公榜未超父包", "public": "0.17", "private": "0.17", "sha": "59eadb7f", "status": "完成", "date": "2026-11-28", "name": "B20"},
+    {"change": "仅换 prompt 为 C/v22f；提示词单变量，公榜回落", "public": "0.13", "private": "0.12", "sha": "d4155b93", "status": "完成", "date": "2026-11-27", "name": "R72-D C-main-lora"},
+    {"change": "父 A 58288888（public 0.18），加 rank-16 main_lora；全程最高公榜", "public": "0.20", "private": "0.13", "sha": "6ef15585", "status": "完成", "date": "2026-11-26", "name": "R65-B-edit-lora"},
+    {"change": "0.18 基线 prompt-only；9 tools / 28 calls / 8 min / thinking 4096", "public": "0.17", "private": "0.15", "sha": "f9f657c5", "status": "完成", "date": "2026-11-24", "name": "v22f-28-8"},
+    {"change": "6 工具 / 26 调用 / 6 分钟；砍预算方向", "public": "0.15", "private": "0.15", "sha": "7ae0fc90", "status": "完成", "date": "2026-11-23", "name": "v2 6tools 26calls 6min"},
+    {"change": "3 个 Skill + 断言；堆能力方向", "public": "0.15", "private": "0.17", "sha": "", "status": "完成", "date": "2026-11-22", "name": "3SKILLS_ASSERT"},
+    {"change": "6 工具 / 32 调用 / 8.5 分钟 / 30 turns；加调用没加分", "public": "0.17", "private": "0.15", "sha": "", "status": "完成", "date": "2026-11-21", "name": "BASE6_32C_8M30"},
+    {"change": "DPO r14 + 380s / 6 工具 / 28 调用；训练线首次上线", "public": "0.15", "private": "0.10", "sha": "", "status": "完成", "date": "2026-11-20", "name": "DPO r14 380s 6tools 28calls"},
+    {"change": "从 BASE6 移除 3 个 graph 工具；graph 方向被证伪", "public": "0.17", "private": "0.13", "sha": "", "status": "完成", "date": "2026-11-19", "name": "BASE6 remove 3 graph tools"},
+    {"change": "r14 uniform20qv + 5 分钟；预算压得太狠", "public": "0.13", "private": "0.15", "sha": "628f47d3", "status": "完成", "date": "2026-11-18", "name": "v19_r14_uniform20qv_5min"},
+    {"change": "r14 uniform20qv；带 LoRA 推理更慢，8 分钟吃不下", "public": "", "private": "", "sha": "61076231", "status": "Timeout", "date": "2026-11-17", "name": "v18_r14_uniform20qv"},
+    {"change": "DPO r8/alpha16；第一次 LoRA 上线，超时", "public": "", "private": "", "sha": "1796a0d0", "status": "Timeout", "date": "2026-11-16", "name": "v17 DPO LoRA (r8/alpha16)"},
+    {"change": "早期最稳的 prompt-only 包之一", "public": "0.18", "private": "0.17", "sha": "", "status": "完成", "date": "2026-11-14", "name": "v_proven"},
+    {"change": "更保守的 v_proven；保守没有换来分数", "public": "0.12", "private": "0.12", "sha": "", "status": "完成", "date": "2026-11-13", "name": "v_proven_safe"},
+    {"change": "SFT LoRA r8，306 例；超时", "public": "", "private": "", "sha": "", "status": "Timeout", "date": "2026-11-12", "name": "v16 SFT LoRA r8 on 306 examples"},
+    {"change": "早期低分基线", "public": "0.05", "private": "0.03", "sha": "", "status": "完成", "date": "2026-11-11", "name": "v10"},
+    {"change": "早期 prompt 迭代", "public": "0.13", "private": "0.12", "sha": "", "status": "完成", "date": "2026-11-10", "name": "v9"},
+    {"change": "早期版本", "public": "0.12", "private": "0.10", "sha": "", "status": "完成", "date": "2026-11-05", "name": "V4"},
+    {"change": "最早基线之一", "public": "0.13", "private": "0.12", "sha": "", "status": "完成", "date": "2026-11-05", "name": "V2"}
+  ]
+}
